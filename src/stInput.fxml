@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.StabilityController">
+    <top><Label text="Stability and Trim — Aircraft Inputs" styleClass="screen-title" /></top>
+    <center><ScrollPane fitToWidth="true"><content><GridPane fx:id="formGrid" /></content></ScrollPane></center>
+    <bottom><HBox alignment="CENTER_RIGHT" spacing="14" styleClass="footer">
+        <Button text="T/W graph" onAction="#back" />
+        <Button text="Calculate" onAction="#calculate" defaultButton="true" />
+        <Button text="Main menu" onAction="#home" />
+    </HBox></bottom>
+    <stylesheets><URL value="@style.css" /></stylesheets>
+</BorderPane>

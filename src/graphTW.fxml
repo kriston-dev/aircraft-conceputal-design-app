@@ -1,39 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<?import javafx.scene.chart.LineChart?>
-<?import javafx.scene.chart.NumberAxis?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.AnchorPane?>
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" 
-            xmlns="http://javafx.com/javafx/25"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.kriston.test1.graphTWController">
+<?import java.net.URL?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.graphTWController" spacing="6">
     <children>
-        <LineChart fx:id="lineChart"
-            title="Constraints: T/W vs Wing Loading"
-            AnchorPane.topAnchor="0.0"
-            AnchorPane.bottomAnchor="0.0"
-            AnchorPane.leftAnchor="0.0"
-            AnchorPane.rightAnchor="0.0">
-
-            <xAxis>
-                <NumberAxis fx:id="xAxis"
-                    label="Wing Loading (N/m^2)"/>
-            </xAxis>
-
-            <yAxis>
-
-                <NumberAxis fx:id="yAxis"
-                    label="Thrust to Weight Ratio (T/W)"/>
-            
-            </yAxis>
-
+        <Label fx:id="coordinateLabel" text="Move over plot; click a feasible point above every curve" styleClass="cursor-label" />
+        <Label fx:id="selectionLabel" text="No design point selected" />
+        <LineChart fx:id="lineChart" title="T/W vs Wing Loading" VBox.vgrow="ALWAYS">
+            <xAxis><NumberAxis fx:id="xAxis" label="Wing Loading (N/m²)" forceZeroInRange="false" /></xAxis>
+            <yAxis><NumberAxis fx:id="yAxis" label="Thrust-to-Weight Ratio" /></yAxis>
         </LineChart>
-        <Label fx:id="coordinateLabel"
-            text="Move mouse over graph to see coordinates"
-            mouseTransparent="true"
-            AnchorPane.topAnchor="10.0"
-            AnchorPane.rightAnchor="10.0"/>
+        <HBox alignment="CENTER_RIGHT" spacing="12" styleClass="footer">
+            <Button text="Edit inputs" onAction="#back" />
+            <Button text="Save project" onAction="#save" />
+            <Button text="Continue to stability / trim" onAction="#continueST" />
+            <Button text="Main menu" onAction="#home" />
+        </HBox>
     </children>
-</AnchorPane>
+    <stylesheets><URL value="@style.css"/></stylesheets>
+</VBox>

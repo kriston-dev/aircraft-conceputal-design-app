@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.SavedController">
+    <top><Label text="Saved Aircraft Projects" styleClass="screen-title"/></top>
+    <center><ListView fx:id="projects" /></center>
+    <bottom><HBox alignment="CENTER_RIGHT" spacing="12" styleClass="footer">
+        <Button text="Open project" onAction="#open" />
+        <Button text="Delete project" onAction="#delete" />
+        <Button text="Main menu" onAction="#home" />
+    </HBox></bottom>
+    <stylesheets><URL value="@style.css"/></stylesheets>
+</BorderPane>

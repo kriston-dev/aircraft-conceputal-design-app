@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.DatcomController">
+    <children>
+        <Label text="Digital DATCOM — Run from JavaFX" styleClass="screen-title" />
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="footer">
+            <Label text="DATCOM executable:" />
+            <TextField fx:id="executablePath" HBox.hgrow="ALWAYS" promptText="C:\path\to\datcom.exe" />
+            <Button text="Browse" onAction="#browse" />
+        </HBox>
+        <Label text="Generated input uses wing / horizontal tail / vertical tail geometry. Verify geometry before running." />
+        <SplitPane orientation="HORIZONTAL" VBox.vgrow="ALWAYS">
+            <items>
+                <ScrollPane fitToWidth="true"><content><VBox spacing="10">
+                    <children>
+                        <GridPane fx:id="formGrid" />
+                        <HBox spacing="10" styleClass="footer">
+                            <Label text="Wing NACA 4-digit:" /><TextField fx:id="wingAirfoil" text="2412" prefWidth="70" />
+                            <Label text="H tail:" /><TextField fx:id="horizontalAirfoil" text="0012" prefWidth="70" />
+                            <Label text="V tail:" /><TextField fx:id="verticalAirfoil" text="0012" prefWidth="70" />
+                        </HBox>
+                    </children>
+                </VBox></content></ScrollPane>
+                <TextArea fx:id="output" editable="false" wrapText="false" style="-fx-font-family: Consolas, monospace;" />
+            </items>
+        </SplitPane>
+        <Label fx:id="status" text="Ready" />
+        <HBox spacing="12" alignment="CENTER_RIGHT" styleClass="footer">
+            <Label text="Takeoff AoA (deg)" />
+            <TextField fx:id="takeoffAoa" prefWidth="75" maxWidth="90" />
+            <Button text="Use DATCOM CLA/CMA/downwash in loads" onAction="#applyToLoads" />
+            <Button text="Preview DATCOM input" onAction="#preview" />
+            <Button fx:id="runButton" text="Run DATCOM" onAction="#run" />
+            <Button text="Main menu" onAction="#home" />
+        </HBox>
+    </children>
+    <stylesheets><URL value="@style.css" /></stylesheets>
+</VBox>
