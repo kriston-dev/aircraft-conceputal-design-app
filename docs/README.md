@@ -14,13 +14,13 @@ Aircraft conceptual Designer was originally based off of MATLAB to graph and obt
 
 ## How to Access:
 
-Look into the the Releases and will find the AircraftConceptualDesigner-Windows.zip to download.
+Look into the the Releases and you will find the AircraftConceptualDesigner-Windows.zip to download.
 Extract the zip file into a desire folder that will not conflict with accessing the needed files, so I would not recommend a OneDrive folder.
 Then open the AircraftConceptualDesigner folder which will hold the app and runtime folder as well as the AircraftConceptualDesigner application. Double click the application to access the program. This can be dragged out to home desktop for easier access.
 
-To access the code of the program, this will be located in the src folder. The src folder will also hold the MATLAB program I was basing the Java code off of.
+To access the code of the program, this will be located in the src folder. The src folder will also hold the MATLAB program that I was basing the Java code off of.
 
-## The program also supports:
+## The program also supports summary:
 
 - Stability and trim calculations
 - Aerodynamic and structural load estimation
