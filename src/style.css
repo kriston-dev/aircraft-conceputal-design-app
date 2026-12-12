@@ -1,0 +1,7 @@
+.root { -fx-font-family: "Segoe UI", Arial, sans-serif; -fx-font-size: 14px; -fx-background-color: #f6f8fc; }
+.label { -fx-text-fill: #182538; }
+.screen-title { -fx-font-size: 26px; -fx-font-weight: bold; -fx-padding: 18 22 14 22; }
+.cursor-label { -fx-font-size: 15px; -fx-padding: 12 16 0 16; }
+.footer { -fx-padding: 12 20 16 20; }
+.button { -fx-background-radius: 7; -fx-padding: 9 18; -fx-cursor: hand; }
+.text-field { -fx-padding: 8; }

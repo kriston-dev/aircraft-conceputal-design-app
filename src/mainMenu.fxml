@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox alignment="CENTER" spacing="18" xmlns="http://javafx.com/javafx/25"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kriston.test1.mainMenuController">
+    <children>
+        <Label text="Aircraft Conceptual Designer" styleClass="screen-title" />
+        <Label text="Performance  ·  Stability &amp; Trim  ·  Aircraft Loads  ·  Digital DATCOM" />
+        <Button text="Thrust-to-Weight / Wing Loading" onAction="#getTW" prefWidth="320" />
+        <Button text="Saved aircraft projects" onAction="#getTwDocs" prefWidth="320" />
+        <Button text="Stability and trim" onAction="#getStability" prefWidth="320" />
+        <Button text="Aircraft loads" onAction="#getLoads" prefWidth="320" />
+        <Button text="Digital DATCOM" onAction="#getDatcom" prefWidth="320" />
+    </children>
+    <stylesheets><URL value="@style.css" /></stylesheets>
+</VBox>

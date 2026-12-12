@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.TWDataInputController">
+    <top><Label text="Thrust-to-Weight / Wing Loading Inputs" styleClass="screen-title" /></top>
+    <center><ScrollPane fitToWidth="true">
+        <content><GridPane hgap="14" vgap="11" alignment="CENTER">
+            <padding><Insets top="18" right="26" bottom="18" left="26" /></padding>
+            <columnConstraints><ColumnConstraints percentWidth="65"/><ColumnConstraints percentWidth="35"/></columnConstraints>
+                <Label text="Engine power (HP)" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <TextField fx:id="Engine_power_HPInput" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+                <Label text="Reference wing span (m)" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <TextField fx:id="SpanInput" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+                <Label text="Starting wing area (m²)" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                <TextField fx:id="Wing_area_rawInput" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+                <Label text="Wing sweep angle (deg)" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+                <TextField fx:id="Sweep_angleInput" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+                <Label text="Mass without wing skin (kg)" GridPane.rowIndex="4" GridPane.columnIndex="0" />
+                <TextField fx:id="Mass_without_wing_skinInput" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+                <Label text="Wing skin density (kg/m³)" GridPane.rowIndex="5" GridPane.columnIndex="0" />
+                <TextField fx:id="Wing_material_densityInput" GridPane.rowIndex="5" GridPane.columnIndex="1" />
+                <Label text="Wing skin thickness (m)" GridPane.rowIndex="6" GridPane.columnIndex="0" />
+                <TextField fx:id="Wing_skin_thicknessInput" GridPane.rowIndex="6" GridPane.columnIndex="1" />
+                <Label text="Minimum drag coefficient C_Dmin" GridPane.rowIndex="7" GridPane.columnIndex="0" />
+                <TextField fx:id="C_DminInput" GridPane.rowIndex="7" GridPane.columnIndex="1" />
+                <Label text="Lift coefficient at minimum drag C_Lmin" GridPane.rowIndex="8" GridPane.columnIndex="0" />
+                <TextField fx:id="C_LminInput" GridPane.rowIndex="8" GridPane.columnIndex="1" />
+                <Label text="Maximum takeoff lift coefficient" GridPane.rowIndex="9" GridPane.columnIndex="0" />
+                <TextField fx:id="C_Lmax_TOInput" GridPane.rowIndex="9" GridPane.columnIndex="1" />
+                <Label text="Takeoff ground roll distance (m)" GridPane.rowIndex="10" GridPane.columnIndex="0" />
+                <TextField fx:id="S_GInput" GridPane.rowIndex="10" GridPane.columnIndex="1" />
+                <Label text="Takeoff stall speed factor" GridPane.rowIndex="11" GridPane.columnIndex="0" />
+                <TextField fx:id="K_TOInput" GridPane.rowIndex="11" GridPane.columnIndex="1" />
+                <Label text="Rolling friction coefficient" GridPane.rowIndex="12" GridPane.columnIndex="0" />
+                <TextField fx:id="Rolling_friction_coefficientInput" GridPane.rowIndex="12" GridPane.columnIndex="1" />
+                <Label text="Takeoff propeller efficiency" GridPane.rowIndex="13" GridPane.columnIndex="0" />
+                <TextField fx:id="Propeller_efficiency_TOInput" GridPane.rowIndex="13" GridPane.columnIndex="1" />
+                <Label text="Takeoff altitude (m)" GridPane.rowIndex="14" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_TOInput" GridPane.rowIndex="14" GridPane.columnIndex="1" />
+                <Label text="Fuel consumed before/during takeoff (gal)" GridPane.rowIndex="15" GridPane.columnIndex="0" />
+                <TextField fx:id="Fuel_spent_ground_to_TOInput" GridPane.rowIndex="15" GridPane.columnIndex="1" />
+                <Label text="Fuel mass per gallon (kg/gal)" GridPane.rowIndex="16" GridPane.columnIndex="0" />
+                <TextField fx:id="Fuel_mass_per_gallonInput" GridPane.rowIndex="16" GridPane.columnIndex="1" />
+                <Label text="Required rate of climb (m/s)" GridPane.rowIndex="17" GridPane.columnIndex="0" />
+                <TextField fx:id="rate_of_climbInput" GridPane.rowIndex="17" GridPane.columnIndex="1" />
+                <Label text="Climb airspeed (knots)" GridPane.rowIndex="18" GridPane.columnIndex="0" />
+                <TextField fx:id="velocity_climbInput" GridPane.rowIndex="18" GridPane.columnIndex="1" />
+                <Label text="Climb altitude (m)" GridPane.rowIndex="19" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_climbInput" GridPane.rowIndex="19" GridPane.columnIndex="1" />
+                <Label text="Cruise airspeed (knots)" GridPane.rowIndex="20" GridPane.columnIndex="0" />
+                <TextField fx:id="velocity_cruiseInput" GridPane.rowIndex="20" GridPane.columnIndex="1" />
+                <Label text="Cruise altitude (m)" GridPane.rowIndex="21" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_cruiseInput" GridPane.rowIndex="21" GridPane.columnIndex="1" />
+                <Label text="Turn radius (m)" GridPane.rowIndex="22" GridPane.columnIndex="0" />
+                <TextField fx:id="radius_turnInput" GridPane.rowIndex="22" GridPane.columnIndex="1" />
+                <Label text="Turn altitude (m)" GridPane.rowIndex="23" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_turnInput" GridPane.rowIndex="23" GridPane.columnIndex="1" />
+                <Label text="Maximum turn lift coefficient" GridPane.rowIndex="24" GridPane.columnIndex="0" />
+                <TextField fx:id="C_Lmax_turnInput" GridPane.rowIndex="24" GridPane.columnIndex="1" />
+                <Label text="Turn stall speed factor" GridPane.rowIndex="25" GridPane.columnIndex="0" />
+                <TextField fx:id="K_turnInput" GridPane.rowIndex="25" GridPane.columnIndex="1" />
+                <Label text="Horizontal acceleration airspeed (knots)" GridPane.rowIndex="26" GridPane.columnIndex="0" />
+                <TextField fx:id="velocity_accelInput" GridPane.rowIndex="26" GridPane.columnIndex="1" />
+                <Label text="Required horizontal acceleration (m/s²)" GridPane.rowIndex="27" GridPane.columnIndex="0" />
+                <TextField fx:id="accel_horizInput" GridPane.rowIndex="27" GridPane.columnIndex="1" />
+                <Label text="Horizontal acceleration altitude (m)" GridPane.rowIndex="28" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_horiz_accelInput" GridPane.rowIndex="28" GridPane.columnIndex="1" />
+                <Label text="Approach airspeed (knots)" GridPane.rowIndex="29" GridPane.columnIndex="0" />
+                <TextField fx:id="velocity_approachInput" GridPane.rowIndex="29" GridPane.columnIndex="1" />
+                <Label text="Approach stall speed factor" GridPane.rowIndex="30" GridPane.columnIndex="0" />
+                <TextField fx:id="K_approachInput" GridPane.rowIndex="30" GridPane.columnIndex="1" />
+                <Label text="Maximum approach lift coefficient" GridPane.rowIndex="31" GridPane.columnIndex="0" />
+                <TextField fx:id="C_Lmax_approachInput" GridPane.rowIndex="31" GridPane.columnIndex="1" />
+                <Label text="Approach altitude (m)" GridPane.rowIndex="32" GridPane.columnIndex="0" />
+                <TextField fx:id="altitude_approachInput" GridPane.rowIndex="32" GridPane.columnIndex="1" />
+        </GridPane></content>
+    </ScrollPane></center>
+    <bottom><HBox spacing="14" alignment="CENTER_RIGHT" styleClass="footer">
+        <Button text="Back" onAction="#back" />
+        <Button text="Calculate constraints" onAction="#handleTWGraph" defaultButton="true" />
+    </HBox></bottom>
+    <stylesheets><URL value="@style.css"/></stylesheets>
+</BorderPane>

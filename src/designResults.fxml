@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.kriston.test1.ResultController">
+    <top><Label fx:id="resultTitle" text="Results" styleClass="screen-title" /></top>
+    <center><TextArea fx:id="output" editable="false" wrapText="false" style="-fx-font-family: Consolas, monospace;" /></center>
+    <bottom><HBox alignment="CENTER_RIGHT" spacing="12" styleClass="footer">
+        <Button text="Edit inputs" onAction="#edit" />
+        <Button text="Save project" onAction="#save" />
+        <Button text="Open DATCOM" onAction="#datcom" />
+        <Button text="Next" onAction="#next" />
+        <Button text="Main menu" onAction="#home" />
+    </HBox></bottom>
+    <stylesheets><URL value="@style.css" /></stylesheets>
+</BorderPane>
